@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1066321759710",
+    "project_id": "doc-scanner-2c35a",
+    "storage_bucket": "doc-scanner-2c35a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066321759710:android:c20239013941c7b4eae14f",
+        "android_client_info": {
+          "package_name": "com.example.doc_scanner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1066321759710-m9tbs15c43b8p3bekqved0b76kesprqc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRTK-FX-WT138-RfF5JVyXntc7QeCqy7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1066321759710-m9tbs15c43b8p3bekqved0b76kesprqc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1066321759710-hp7g738vet8eu9fnn485efp43dejg67i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.docScanner"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

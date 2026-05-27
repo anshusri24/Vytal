@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Document Scanner App">
+
+  <!-- CORS Fix for Google Sign-In popup -->
+  <meta http-equiv="Cross-Origin-Opener-Policy" content="same-origin-allow-popups">
+  <meta http-equiv="Cross-Origin-Embedder-Policy" content="unsafe-none">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="doc_scanner">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png"/>
+
+  <title>Document Scanner</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Google Sign-In -->
+  <meta name="google-signin-client_id"
+        content="1066321759710-m9tbs15c43b8p3bekqved0b76kesprqc.apps.googleusercontent.com"/>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+
+  <!-- ❌ REMOVED Firebase compat JS scripts -->
+  <!-- firebase_core ^3.x bundles its own JS SDK automatically -->
+  <!-- Adding them manually causes the ArgumentError crash on web -->
+
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
